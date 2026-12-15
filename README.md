@@ -122,6 +122,7 @@ Ouvrir [http://localhost:8080](http://localhost:8080) dans le navigateur (adapte
 
 ## 6. Résolution des problèmes
 
+
 **Port déjà utilisé :** modifier `MYSQL_PORT` ou `PHPMYADMIN_PORT` dans `.env`, puis relancer `docker compose up -d`.
 
 **Connexion refusée :** vérifier les logs et attendre la fin de l'initialisation de MySQL.
